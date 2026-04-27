@@ -41,7 +41,3 @@ python main.py
   https://www.cdc.gov/covid/signs-symptoms/index.html
 - Trabalho relacionado:
   https://conic-semesp.org.br/anais/files/2020/trabalho-1000006204.pdf
-
-## Observacao
-
-Para uso no GitHub, o ideal e manter o projeto com esse aviso bem visivel: trata-se de um sistema de **triagem inicial** e **nao de um sistema de diagnostico definitivo**.
